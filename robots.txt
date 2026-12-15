@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Remplacer votre-domaine.fr par le domaine du site avant mise en ligne.
+Sitemap: https://votre-domaine.fr/sitemap.xml
